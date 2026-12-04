@@ -11,25 +11,18 @@ public class Pila {
             System.out.println("No se puede ya se lleno la pila");
             return;
         }
-        this.tope += 1;
-        this.datos[tope] = dato;
+        this.tope += 1;  // Incrementa el tope antes de asignar el valor POSICION -1 +1 = 0
+        this.datos[tope] = dato; // Asigna el valor al índice correcto
     }
 
-    public int peek() {
+    public int peek() {    // Devuelve el valor en la cima de la pila sin eliminarlo
         return datos[tope];
     }
 
-    public int pop() {
+    public int pop() {            // Devuelve el valor en la cima de la pila y lo elimina
         int valor = datos[tope];
-        tope -= 1;
+        tope = tope - 1;
         return valor;
     }
 
-    public boolean isEmpty() {
-        return tope == -1;
-    }
-
-    public boolean isFull() {
-        return tope == 4;
-    }
 }
