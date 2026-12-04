@@ -25,11 +25,4 @@ public class PilaChar {
         return valor;
     }
 
-    public boolean isEmpty() {
-        return tope == -1;
-    }
-
-    public boolean isFull() {
-        return tope == 4;
-    }
 }
